@@ -128,6 +128,8 @@ export default function CheckoutClient() {
       const payment: PayherePayment = {
         sandbox: true,
         merchant_id: merchantId,
+        return_url: `${window.location.origin}/order-confirmation?order=${orderId}`,
+        cancel_url: `${window.location.origin}/checkout`,
         notify_url: `${window.location.origin}/api/payhere/notify`,
         order_id: orderId,
         items: items.map((i) => i.name).join(", ").slice(0, 255),

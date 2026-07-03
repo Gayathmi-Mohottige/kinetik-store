@@ -1,8 +1,11 @@
 export type PayherePayment = {
   sandbox: boolean;
   merchant_id: string;
-  return_url?: string;
-  cancel_url?: string;
+  // PayHere's own server expects these keys to always be present in the
+  // request (even the official JS SDK sample sets them, just to `undefined`) —
+  // omitting them entirely causes a 500 from their checkoutJ endpoint.
+  return_url: string;
+  cancel_url: string;
   notify_url: string;
   order_id: string;
   items: string;
