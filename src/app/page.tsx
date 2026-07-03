@@ -1,5 +1,6 @@
 import Hero from "@/components/home/Hero";
 import Marquee from "@/components/home/Marquee";
+import Lookbook from "@/components/home/Lookbook";
 import CategoryTiles from "@/components/home/CategoryTiles";
 import LatestGrid from "@/components/home/LatestGrid";
 import ActivityTiles from "@/components/home/ActivityTiles";
@@ -12,6 +13,9 @@ export default function Home() {
     <>
       <Hero />
       <Marquee />
+      <Reveal>
+        <Lookbook />
+      </Reveal>
       <Reveal>
         <CategoryTiles />
       </Reveal>

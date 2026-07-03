@@ -1,13 +1,14 @@
 import Link from "next/link";
 import Image from "next/image";
+import { pexels } from "@/lib/images";
 
 const TILES = [
-  { label: "Men", href: "/shop?gender=men", seed: "kinetik-tile-men" },
-  { label: "Women", href: "/shop?gender=women", seed: "kinetik-tile-women" },
+  { label: "Men", href: "/shop?gender=men", image: pexels(13459944, 900, 1200) },
+  { label: "Women", href: "/shop?gender=women", image: pexels(8846581, 900, 1200) },
   {
     label: "Accessories",
     href: "/shop?category=Accessories",
-    seed: "kinetik-tile-accessories",
+    image: pexels(2529157, 900, 1200),
   },
 ];
 
@@ -22,7 +23,7 @@ export default function CategoryTiles() {
             className="group relative block aspect-[3/4] overflow-hidden bg-smoke"
           >
             <Image
-              src={`https://picsum.photos/seed/${tile.seed}/900/1200`}
+              src={tile.image}
               alt={tile.label}
               fill
               sizes="(min-width: 640px) 33vw, 100vw"

@@ -16,8 +16,16 @@ export default function Newsletter() {
   }
 
   return (
-    <section className="bg-volt py-20">
-      <div className="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:px-8">
+    <section className="relative overflow-hidden bg-volt py-20">
+      <span
+        aria-hidden="true"
+        className="display pointer-events-none absolute inset-x-0 -bottom-6 select-none text-center text-[22vw] leading-none text-transparent sm:-bottom-10"
+        style={{ WebkitTextStroke: "1.5px rgba(11,11,13,0.08)" }}
+      >
+        KINETIK
+      </span>
+
+      <div className="relative mx-auto max-w-2xl px-4 text-center sm:px-6 lg:px-8">
         <h2 className="display text-3xl sm:text-4xl">Get 10% off your first order</h2>
         <p className="mt-3 text-sm text-ink/70">
           Sign up for early access to new drops and members-only pricing.

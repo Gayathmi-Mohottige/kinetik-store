@@ -1,3 +1,5 @@
+import { pexels } from "@/lib/images";
+
 export type Gender = "men" | "women" | "unisex";
 
 export type Category =
@@ -23,15 +25,6 @@ export type Product = {
   blurb: string;
 };
 
-/**
- * Placeholder product photography — swap these for real product shots before
- * launch. Each entry is a deterministic Picsum seed so images never 404;
- * replace the `img()` calls below with your CDN/asset URLs.
- */
-function img(seed: string): string {
-  return `https://picsum.photos/seed/${seed}/900/1125`;
-}
-
 const SIZES_APPAREL = ["XS", "S", "M", "L", "XL", "XXL"];
 const SIZES_WOMEN = ["XS", "S", "M", "L", "XL"];
 const ONE_SIZE = ["One Size"];
@@ -48,7 +41,7 @@ export const products: Product[] = [
     tag: "bestseller",
     colors: ["Jet Black", "Graphite"],
     sizes: SIZES_APPAREL,
-    images: [img("kinetik-vantablack-hoodie-1"), img("kinetik-vantablack-hoodie-2")],
+    images: [pexels(20340577), pexels(6295752)],
     blurb:
       "A heavyweight fleece hoodie engineered for total light absorption. Brushed interior, dropped shoulder, zero branding.",
   },
@@ -61,7 +54,7 @@ export const products: Product[] = [
     tag: "new",
     colors: ["Jet Black", "Olive"],
     sizes: SIZES_APPAREL,
-    images: [img("kinetik-stormtrack-jogger-1"), img("kinetik-stormtrack-jogger-2")],
+    images: [pexels(11328499), pexels(18393502)],
     blurb:
       "Water-resistant shell jogger with articulated knees and a toggle-lock waistband built for cold starts.",
   },
@@ -73,7 +66,7 @@ export const products: Product[] = [
     category: "Tees",
     colors: ["Black", "White", "Volt"],
     sizes: SIZES_APPAREL,
-    images: [img("kinetik-apex-tee-1"), img("kinetik-apex-tee-2")],
+    images: [pexels(4162475), pexels(4162488)],
     blurb:
       "A four-way stretch training tee with a laser-cut hem and moisture-wicking mesh yoke.",
   },
@@ -85,7 +78,7 @@ export const products: Product[] = [
     category: "Tanks",
     colors: ["Black", "Grey Marle"],
     sizes: SIZES_APPAREL,
-    images: [img("kinetik-momentum-tank-1"), img("kinetik-momentum-tank-2")],
+    images: [pexels(10305224), pexels(17559312)],
     blurb:
       "Drop-armhole training tank in a featherweight jersey that stays dry through the last set.",
   },
@@ -98,7 +91,7 @@ export const products: Product[] = [
     tag: "bestseller",
     colors: ["Black", "Navy"],
     sizes: SIZES_APPAREL,
-    images: [img("kinetik-recon-shorts-1"), img("kinetik-recon-shorts-2")],
+    images: [pexels(116077), pexels(936094)],
     blurb:
       "A 7-inch training short with a bonded liner and zip security pocket for keys and cards.",
   },
@@ -110,7 +103,7 @@ export const products: Product[] = [
     category: "Tees",
     colors: ["Black", "Charcoal"],
     sizes: SIZES_APPAREL,
-    images: [img("kinetik-ironclad-tee-1"), img("kinetik-ironclad-tee-2")],
+    images: [pexels(30672399), pexels(4162475)],
     blurb:
       "Second-skin compression tee with flatlock seams that disappear under a jacket or alone in the gym.",
   },
@@ -123,7 +116,7 @@ export const products: Product[] = [
     tag: "new",
     colors: ["Black", "Volt"],
     sizes: SIZES_APPAREL,
-    images: [img("kinetik-grid-runner-shorts-1"), img("kinetik-grid-runner-shorts-2")],
+    images: [pexels(5039659), pexels(6388976)],
     blurb:
       "A 5-inch split-hem runner built with reflective trims for early starts and late finishes.",
   },
@@ -138,7 +131,7 @@ export const products: Product[] = [
     tag: "bestseller",
     colors: ["Black", "Mocha", "Sage"],
     sizes: SIZES_WOMEN,
-    images: [img("kinetik-airsculpt-leggings-1"), img("kinetik-airsculpt-leggings-2")],
+    images: [pexels(3855612), pexels(3822227)],
     blurb:
       "Second-skin sculpting leggings in a buttery, squat-proof fabric with a pocketed high-rise waistband.",
   },
@@ -151,7 +144,7 @@ export const products: Product[] = [
     tag: "new",
     colors: ["Black", "Blush"],
     sizes: SIZES_WOMEN,
-    images: [img("kinetik-flux-bra-1"), img("kinetik-flux-bra-2")],
+    images: [pexels(3757374), pexels(6049164)],
     blurb:
       "Seamless knit bra with medium support and a racerback cut engineered to move with you, not against you.",
   },
@@ -163,7 +156,7 @@ export const products: Product[] = [
     category: "Tanks",
     colors: ["Black", "Cream"],
     sizes: SIZES_WOMEN,
-    images: [img("kinetik-contour-tank-1"), img("kinetik-contour-tank-2")],
+    images: [pexels(3775599), pexels(8180639)],
     blurb:
       "A ribbed, body-skimming tank that layers clean under a hoodie or stands alone in the studio.",
   },
@@ -176,7 +169,7 @@ export const products: Product[] = [
     tag: "bestseller",
     colors: ["Black", "Stone"],
     sizes: SIZES_WOMEN,
-    images: [img("kinetik-halo-hoodie-1"), img("kinetik-halo-hoodie-2")],
+    images: [pexels(6995863), pexels(17355465)],
     blurb:
       "Cropped fleece hoodie with a raw hem and oversized hood, cut for rest days and warmups alike.",
   },
@@ -188,7 +181,7 @@ export const products: Product[] = [
     category: "Leggings",
     colors: ["Black", "Deep Teal"],
     sizes: SIZES_WOMEN,
-    images: [img("kinetik-sculptline-legging-1"), img("kinetik-sculptline-legging-2")],
+    images: [pexels(3844000), pexels(6049164)],
     blurb:
       "A rib-panelled high-rise legging with compressive support built for heavy lifting days.",
   },
@@ -200,7 +193,7 @@ export const products: Product[] = [
     category: "Sports Bras",
     colors: ["Black", "Volt"],
     sizes: SIZES_WOMEN,
-    images: [img("kinetik-velocity-bra-1"), img("kinetik-velocity-bra-2")],
+    images: [pexels(3764154), pexels(3844000)],
     blurb:
       "High-impact bra with a moulded shelf and adjustable straps, tested for sprint intervals.",
   },
@@ -213,7 +206,7 @@ export const products: Product[] = [
     tag: "new",
     colors: ["Black", "Sand"],
     sizes: SIZES_WOMEN,
-    images: [img("kinetik-studio-wrap-tank-1"), img("kinetik-studio-wrap-tank-2")],
+    images: [pexels(14151417), pexels(4753996)],
     blurb:
       "A relaxed wrap-front tank in brushed cotton-feel jersey, built for the walk between studio and street.",
   },
@@ -228,7 +221,7 @@ export const products: Product[] = [
     tag: "bestseller",
     colors: ["Black/Volt", "Triple White"],
     sizes: SHOE_SIZES,
-    images: [img("kinetik-court-trainer-1"), img("kinetik-court-trainer-2")],
+    images: [pexels(18155790), pexels(1124466)],
     blurb:
       "A responsive court-to-street trainer with a lime midsole pop and a knit upper that breathes under load.",
   },
@@ -240,7 +233,7 @@ export const products: Product[] = [
     category: "Accessories",
     colors: ["Black", "Olive"],
     sizes: ONE_SIZE,
-    images: [img("kinetik-vertex-duffel-1"), img("kinetik-vertex-duffel-2")],
+    images: [pexels(1058959), pexels(1986996)],
     blurb:
       "A water-resistant duffel with a vented shoe compartment and a moulded base that stands on its own.",
   },
@@ -253,7 +246,7 @@ export const products: Product[] = [
     tag: "new",
     colors: ["Black"],
     sizes: ONE_SIZE,
-    images: [img("kinetik-flexband-set-1"), img("kinetik-flexband-set-2")],
+    images: [pexels(8846273), pexels(8417517)],
     blurb:
       "Three-tier resistance bands with a canvas carry pouch, built for warmups, activation, and travel days.",
   },
@@ -265,7 +258,7 @@ export const products: Product[] = [
     category: "Accessories",
     colors: ["Black", "White"],
     sizes: ["S/M", "L/XL"],
-    images: [img("kinetik-grip-socks-1"), img("kinetik-grip-socks-2")],
+    images: [pexels(2608438), pexels(9594142)],
     blurb:
       "Crew-length grip socks with silicone tread, built for studio floors and barefoot lifting alike.",
   },
